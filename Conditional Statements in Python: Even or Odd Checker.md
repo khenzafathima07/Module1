@@ -12,7 +12,15 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-
+```
+a = int(input("Enter a number: "))
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+```
 ## Output
+![Uploading WhatsApp Image 2026-12-16 at 10.37.08 AM.jpeg…]()
 
 ## Result
+Thus the Python program to check whether a given number is even or odd was executed successfully and the output is verified.
