@@ -20,7 +20,7 @@ else:
     print("ODD")
 ```
 ## Output
-<img width="1599" height="899" alt="WhatsApp Image 2026-12-16 at 10 37 08 AM" src="https://github.com/user-attachments/assets/eac34b47-635e-441f-91c2-ce585ac6b5ec" />
+<img width="915" height="392" alt="Screenshot 2026-12-16 150355" src="https://github.com/user-attachments/assets/64ff915b-afbd-4264-adc9-bbf3065f0374" />
 
 
 ## Result
