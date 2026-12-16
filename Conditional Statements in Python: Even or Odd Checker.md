@@ -20,7 +20,8 @@ else:
     print("ODD")
 ```
 ## Output
-![Uploading WhatsApp Image 2026-12-16 at 10.37.08 AM.jpeg…]()
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-16 at 10 37 08 AM" src="https://github.com/user-attachments/assets/eac34b47-635e-441f-91c2-ce585ac6b5ec" />
+
 
 ## Result
 Thus the Python program to check whether a given number is even or odd was executed successfully and the output is verified.
